@@ -1,0 +1,10 @@
+name: deploy
+on:
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "승인됨 — 여기서 실제 배포 명령을 실행한다 ($GITHUB_SHA)"
